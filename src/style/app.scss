@@ -1,0 +1,43 @@
+@import "font";
+
+:root {
+  --safe-area-inset-top: 0;
+  --safe-area-inset-right: 0;
+  --safe-area-inset-bottom: 0;
+  --safe-area-inset-left: 0;
+}
+
+@supports ((top: constant(safe-area-inset-top)) or (top: env(safe-area-inset-top))) and
+          ((right: constant(safe-area-inset-right)) or (right: env(safe-area-inset-right))) and
+          ((bottom: constant(safe-area-inset-bottom)) or (bottom: env(safe-area-inset-bottom))) and
+          ((left: constant(safe-area-inset-left)) or (left: env(safe-area-inset-left))) {
+  :root {
+    --safe-area-inset-top: constant(safe-area-inset-top);
+    --safe-area-inset-top: env(safe-area-inset-top);
+    --safe-area-inset-right: constant(safe-area-inset-right);
+    --safe-area-inset-right: env(safe-area-inset-right);
+    --safe-area-inset-bottom: constant(safe-area-inset-bottom);
+    --safe-area-inset-bottom: env(safe-area-inset-bottom);
+    --safe-area-inset-left: constant(safe-area-inset-left);
+    --safe-area-inset-left: env(safe-area-inset-left);
+  }
+}
+
+* {
+  outline: none;
+  user-select: none;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+#app {
+  margin: 0 auto;
+  position: relative;
+  max-width: 500px;
+  min-height: 100vh;
+  font-weight: 400;
+  touch-action: manipulation;
+  -moz-osx-font-smoothing: grayscale; // 字体圆滑
+  -webkit-font-smoothing: antialiased; // 字体圆滑
+  font-family: 'Helvetica Neue', Helvetica, 'Microsoft Yahei', Arial, sans-serif;
+}

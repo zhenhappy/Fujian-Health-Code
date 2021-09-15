@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 87 130" class="design-iconfont">
+  <defs>
+    <linearGradient x1="0%" y1="58.9649789%" x2="100%" y2="58.9649789%" id="yuvab4mvfa">
+      <stop stop-color="#FFF" offset="0%"/>
+      <stop stop-color="#E8ECFB" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="7.17723046%" y1="50%" x2="100%" y2="50%" id="3u70wkyplb">
+      <stop stop-color="#DADCE3" stop-opacity=".50341626" offset="0%"/>
+      <stop stop-color="#B3B6C3" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <path d="M193,78 L263,78 C271.836556,78 279,88.6618701 279,101.813953 L279,206 L193,206" transform="translate(-193 -77)" fill="url(#yuvab4mvfa)" stroke="url(#3u70wkyplb)" fill-rule="evenodd"/>
+</svg>

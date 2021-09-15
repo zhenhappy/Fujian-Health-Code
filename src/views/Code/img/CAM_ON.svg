@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 44 44" class="design-iconfont">
+  <defs>
+    <linearGradient x1="8.23383522%" y1="4.22734876%" x2="82.9410367%" y2="64.4459407%" id="bzar16iywc">
+      <stop stop-color="#869FFF" offset="0%"/>
+      <stop stop-color="#365DF5" offset="100%"/>
+    </linearGradient>
+    <filter x="-13.9%" y="-13.9%" width="138.9%" height="138.9%" filterUnits="objectBoundingBox" id="yg58usc12a">
+      <feOffset dx="2" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"/>
+      <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"/>
+      <feColorMatrix values="0 0 0 0 0.256083561 0 0 0 0 0.347788495 0 0 0 0 0.695727804 0 0 0 0.2 0" in="shadowBlurOuter1"/>
+    </filter>
+    <rect id="bz6cdgdm5b" x="0" y="0" width="36" height="36" rx="4"/>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <g transform="translate(2 2)">
+      <use fill="#000" filter="url(#yg58usc12a)" xlink:href="#bz6cdgdm5b"/>
+      <use fill="url(#bzar16iywc)" xlink:href="#bz6cdgdm5b"/>
+    </g>
+    <g fill="#FFF">
+      <path d="M11.23491,13.0312134 C16.7924223,13.0312134 21.5508954,16.4624572 22.4110725,21.1596444 L22.439808,21.3259496 L0,21.5260004 C0.670935541,16.6499672 5.52628868,13.0312134 11.23491,13.0312134 Z" fill-rule="nonzero" transform="translate(8.545455 8.136364)"/>
+      <path d="M11.219904 0A5.28763114 5.28763114 0 1 0 11.219904 10.57526228A5.28763114 5.28763114 0 1 0 11.219904 0Z" transform="translate(8.545455 8.136364)"/>
+    </g>
+  </g>
+</svg>
